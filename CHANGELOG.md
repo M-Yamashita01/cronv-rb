@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/M-Yamashita01/cronv-rb/compare/v0.3.0...v0.4.0) (2026-12-07)
+
+
+### Features
+
+* add Renovate configuration for automated dependency updates ([b54d98c](https://github.com/M-Yamashita01/cronv-rb/commit/b54d98c206d938c9174ddf7b3c49f479e2bbfaac))
+
 ## [0.3.0](https://github.com/M-Yamashita01/cronv-rb/compare/v0.2.0...v0.3.0) (2026-11-04)
 
 
