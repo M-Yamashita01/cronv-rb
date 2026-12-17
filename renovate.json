@@ -9,12 +9,14 @@
   "schedule": ["every weekend"],
   "prConcurrentLimit": 5,
   "platformAutomerge": false,
+  "minimumReleaseAge": "7 days",
   "osvVulnerabilityAlerts": true,
   "vulnerabilityAlerts": {
     "enabled": true,
     "labels": ["dependencies", "security"],
     "automerge": true,
-    "schedule": ["at any time"]
+    "schedule": ["at any time"],
+    "minimumReleaseAge": null
   },
   "packageRules": [
     {
